@@ -31,6 +31,14 @@
 
 <br/>
 
+## 📌 Featured Repositories
+
+| BootSignal | Ansimdonghaeng |
+| ------------- | ------------- |
+| [![BootSignal](https://github-readme-stats.vercel.app/api/pin/?username=prgrms-aibe-devcourse&repo=AIBE5_FinalProject_Team5_BE&theme=dark&hide_border=true&show_owner=true)](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team5_BE) | [![Ansimdonghaeng](https://github-readme-stats.vercel.app/api/pin/?username=prgrms-aibe-devcourse&repo=AIBE5_Project2_Team4_BE&theme=dark&hide_border=true&show_owner=true)](https://github.com/prgrms-aibe-devcourse/AIBE5_Project2_Team4_BE) |
+
+<br/>
+
 ## ⚒️ Tech Stack
 
 - **Language** : `Java` `JavaScript` `SQL` `HTML` `CSS`
@@ -47,7 +55,7 @@
 
 | GitHub Stats | Most Used Languages |
 | ------------- | ------------- |
-| <img src="https://github-readme-stats.vercel.app/api?username=yongseong123&show_icons=true&theme=dark&hide_border=true" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yongseong123&layout=compact&theme=dark&hide_border=true" /> |
+| <img src="https://github-readme-stats.vercel.app/api?username=yongseong123&show_icons=true&include_all_commits=true&theme=dark&hide_border=true" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yongseong123&layout=compact&theme=dark&hide_border=true" /> |
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yongseong123&theme=dark" />
