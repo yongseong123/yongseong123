@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="114" viewBox="0 -4 350 114" role="img" aria-labelledby="title">
+  <title id="title">안심동행 · 이음 · Java · Spring Boot · Oracle</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.3">
+      <stop stop-color="#0d1117"/><stop offset="1" stop-color="#171f2d"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#7fb8ff" stop-opacity=".19"/><stop offset="1" stop-color="#7fb8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x=".5" y=".5" width="349" height="105" rx="10" fill="url(#bg)" stroke="#303946"/>
+  <ellipse cx="294" cy="53" rx="56" ry="53" fill="url(#aura)"/>
+  <g transform="translate(267 24) scale(.94)" color="#7fb8ff" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M32 49 10 28C-3 13 16-3 30 13 44-3 63 13 50 28Z"/><path d="M6 31h15l6-10 6 18 5-8h16" stroke-width="3"/></g>
+  <g font-family="Segoe UI, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+    <text x="20" y="43" fill="#f0f6fc" font-size="21" font-weight="700">안심동행 · 이음</text>
+    <circle cx="25" cy="72" r="5" fill="#7fb8ff"/>
+    <text x="38" y="77" font-size="14" fill="#c3cddc">Java  ·  Spring Boot  ·  Oracle</text>
+  </g>
+</svg>

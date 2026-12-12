@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="114" viewBox="0 -4 350 114" role="img" aria-labelledby="title">
+  <title id="title">BootSignal · Java · Spring Boot · OpenAI</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.3">
+      <stop stop-color="#0d1117"/><stop offset="1" stop-color="#171f2d"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#54d8c5" stop-opacity=".19"/><stop offset="1" stop-color="#54d8c5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x=".5" y=".5" width="349" height="105" rx="10" fill="url(#bg)" stroke="#303946"/>
+  <ellipse cx="294" cy="53" rx="56" ry="53" fill="url(#aura)"/>
+  <g transform="translate(267 24) scale(.94)" color="#54d8c5" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M13 49V38m12 11V28m12 21V18m12 31V8" stroke-width="7"/><path d="M10 24 22 12l6 5L39 6"/></g>
+  <g font-family="Segoe UI, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+    <text x="20" y="43" fill="#f0f6fc" font-size="21" font-weight="700">BootSignal</text>
+    <circle cx="25" cy="72" r="5" fill="#54d8c5"/>
+    <text x="38" y="77" font-size="14" fill="#c3cddc">Java  ·  Spring Boot  ·  OpenAI</text>
+  </g>
+</svg>
