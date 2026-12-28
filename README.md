@@ -150,10 +150,6 @@ AI 응답이 실패해도 사용자가 결과를 받을 수 있게 하고, 함�
       <td><strong>동국대학교 WISE캠퍼스</strong><br><code>2019.03–2025.02</code></td>
       <td>ICT·빅데이터학부 컴퓨터공학전공 졸업</td>
     </tr>
-    <tr>
-      <td><strong>자격</strong></td>
-      <td>SQL 개발자(SQLD) · 2024.06<br>정보처리기사 필기 합격</td>
-    </tr>
   </tbody>
 </table>
 
